@@ -10,7 +10,6 @@ Bible Speed Read uses RSVP (Rapid Serial Visual Presentation) technology to help
 
 - Adjustable reading speed
 - Multiple Bible translations
-- Offline reading with downloaded translations
 - Progress saving
 - Clean, distraction-free interface
 - Support for iPhone, iPad, and Mac
@@ -20,9 +19,6 @@ Bible Speed Read uses RSVP (Rapid Serial Visual Presentation) technology to help
 ### How do I adjust the reading speed?
 Go to Settings and use the speed slider to set your preferred words per minute (WPM).
 
-### Can I read offline?
-Yes! Download your preferred Bible translations in the Downloads section for offline access.
-
 ### How do I change translations?
 Tap the book selector and choose from available translations.
 
@@ -30,7 +26,7 @@ Tap the book selector and choose from available translations.
 
 If you have questions, feedback, or need assistance, please contact us at:
 
-**Email:** [messenger1316@gmail.com](mailto:messenger1316@gmail.com)
+**Email:** [bible.speed.read@gmail.com](mailto:bible.speed.read@gmail.com)
 
 ## Links
 
