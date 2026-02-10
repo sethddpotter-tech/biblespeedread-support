@@ -1,36 +1,54 @@
-# Bible Speed Read - Support
+# Privacy Policy for Bible Speed Read
 
-Welcome to the support page for Bible Speed Read.
+**Last updated: February 10, 2026**
 
-## About the App
+## Overview
 
-Bible Speed Read uses RSVP (Rapid Serial Visual Presentation) technology to help you read Scripture more efficiently. Words are displayed one at a time at your chosen speed, allowing for increased focus and comprehension.
+Bible Speed Read is committed to protecting your privacy. This app is designed to help you read the Bible using RSVP (Rapid Serial Visual Presentation) technology.
 
-## Features
+## Data Collection
 
-- Adjustable reading speed
-- Multiple Bible translations
-- Progress saving
-- Clean, distraction-free interface
-- Support for iPhone, iPad, and Mac
+Bible Speed Read does **not** collect, store, or share any personal information.
 
-## Frequently Asked Questions
+### What we don't collect:
+- Personal identification information
+- Location data
+- Usage analytics
+- Advertising identifiers
 
-### How do I adjust the reading speed?
-Go to Settings and use the speed slider to set your preferred words per minute (WPM).
+### What is stored locally on your device:
+- Your reading preferences (speed, font size)
+- Your reading progress
 
-### How do I change translations?
-Tap the book selector and choose from available translations.
+This data is stored only on your device and never leaves it.
 
-## Contact Support
+## Third-Party Services
 
-If you have questions, feedback, or need assistance, please contact us at:
+This app uses the following services to provide Bible content:
+- YouVersion API
+- ESV API (Crossway)
+
+These services may have their own privacy policies. We encourage you to review their policies:
+- [YouVersion Privacy Policy](https://www.bible.com/privacy)
+- [Crossway Privacy Policy](https://www.crossway.org/privacy/)
+
+## Children's Privacy
+
+Bible Speed Read does not knowingly collect any personal information from children. The app is suitable for users of all ages.
+
+## Data Security
+
+Since we do not collect or transmit personal data, there is no risk of your personal information being compromised through our app.
+
+## Changes to This Policy
+
+We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated revision date.
+
+## Contact Us
+
+If you have any questions about this privacy policy, please contact us at:
 
 **Email:** [bible.speed.read@gmail.com](mailto:bible.speed.read@gmail.com)
-
-## Links
-
-- [Privacy Policy](privacy-policy.md)
 
 ---
 
